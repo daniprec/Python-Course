@@ -7,7 +7,7 @@ This page contains quizzes and exams from previous years. Use them to practise, 
 
 Exam formats and assessment criteria have changed over time, so older materials may not match the current structure exactly. However, the core concepts remain relevant.
 
-Some exams include solutions. For those that do not, you may use an AI assistant to draft a solution, but make sure you check its reasoning and code carefully.
+Every exam includes its solutions and the cheatsheet that students received. Try each exam on your own before you look at the solutions.
 
 If you have any questions, contact me at [dprecioso@faculty.ie.edu](mailto:dprecioso@faculty.ie.edu).
 
@@ -61,3 +61,4 @@ Module 2 has no separate quizzes because it is assessed in the midterm exam. Mod
 - [25_retake_Madrid.pdf](exams/25_retake_Madrid.pdf) — <a href="exams/25_retake_Madrid.pdf" download>Download</a>
 - [25_final_Segovia.pdf](exams/25_final_Segovia.pdf) — <a href="exams/25_final_Segovia.pdf" download>Download</a>
 - [25_retake_Segovia.pdf](exams/25_retake_Segovia.pdf) — <a href="exams/25_retake_Segovia.pdf" download>Download</a>
+- [26_final.pdf](exams/26_final_A.pdf) — <a href="exams/26_final_A.pdf" download>Download</a>
